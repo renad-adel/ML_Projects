@@ -1,0 +1,114 @@
+{
+    "group_members": [
+        {
+            "name": "Jumana Amir Mahmoud",
+            "id": "2401245398"
+        },
+        {
+            "name": "Sarah Khaled Mohamed",
+            "id": "2401244359"
+        },
+        {
+            "name": "Renad Adel Abdelfattah",
+            "id": "2401247764"
+        },
+        {
+            "name": "Rahma Mohamed Fathy",
+            "id": "2401246087"
+        },
+        {
+            "name": "Rita Fady George",
+            "id": "2401245649"
+        }
+    ],
+    "best_hyperparameters": {
+        "regression": {
+            "KNN Regressor": {
+                "metric": "euclidean",
+                "n_neighbors": 15,
+                "weights": "distance"
+            },
+            "SVR (RBF)": {
+                "C": 1,
+                "epsilon": 0.05,
+                "gamma": "scale"
+            },
+            "Random Forest Reg": {
+                "max_depth": 20,
+                "min_samples_split": 2,
+                "n_estimators": 200
+            }
+        },
+        "classification": {
+            "KNN Classifier": {
+                "metric": "euclidean",
+                "n_neighbors": 15,
+                "weights": "distance"
+            },
+            "SVC (RBF)": {
+                "C": 1,
+                "gamma": "scale",
+                "kernel": "rbf"
+            },
+            "Random Forest Clf": {
+                "max_depth": 20,
+                "min_samples_split": 2,
+                "n_estimators": 100
+            }
+        }
+    },
+    "cv_stability": {
+        "regression": {
+            "KNN Regressor": {
+                "mean_r2": 0.9246,
+                "std_r2": 0.0037
+            },
+            "SVR (RBF)": {
+                "mean_r2": 0.9696,
+                "std_r2": 0.0014
+            },
+            "Random Forest Reg": {
+                "mean_r2": 0.9689,
+                "std_r2": 0.0009
+            },
+            "Voting Regressor": {
+                "mean_r2": 0.9691,
+                "std_r2": 0.001
+            },
+            "Stacking Regressor": {
+                "mean_r2": 0.9742,
+                "std_r2": 0.001
+            },
+            "Gradient Boost Reg": {
+                "mean_r2": 0.9706,
+                "std_r2": 0.0016
+            }
+        },
+        "classification": {
+            "KNN Classifier": {
+                "mean_accuracy": 0.8862,
+                "std_accuracy": 0.0019
+            },
+            "SVC (RBF)": {
+                "mean_accuracy": 0.9316,
+                "std_accuracy": 0.0056
+            },
+            "Random Forest Clf": {
+                "mean_accuracy": 0.8151,
+                "std_accuracy": 0.0046
+            },
+            "Voting Classifier": {
+                "mean_accuracy": 0.9072,
+                "std_accuracy": 0.0042
+            },
+            "Stacking Classifier": {
+                "mean_accuracy": 0.9325,
+                "std_accuracy": 0.0041
+            },
+            "Gradient Boost Clf": {
+                "mean_accuracy": 0.9382,
+                "std_accuracy": 0.0044
+            }
+        }
+    }
+}
